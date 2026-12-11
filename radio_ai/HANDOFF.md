@@ -45,4 +45,4 @@
 - 연결 상태
   - 구글 드라이브: 연결됨
   - Gmail: 12/9 기준 연결이 끊겨 있음. claude.ai 커넥터 설정에서 다시 로그인해야 함
-- 유튜브는 자동 접속이 막혀 있다. 영상 속 워딩이 필요하면 사용자에게 링크나 음성을 받아 faster-whisper 로 받아 적는다
+- 유튜브: 12/11 개인 환경 'maumcore'(youtube.com 허용)를 만들고 yt-dlp·youtube-transcript-api 를 설치했지만, 유튜브가 클라우드 IP를 로봇으로 보고 막음(google.com/sorry). 영상 내용은 사용자에게 '스크립트 표시' 글을 받거나 음성 파일을 받아 faster-whisper 로 받아 적는다(모델 받으려면 huggingface 호스트 허용 필요)
