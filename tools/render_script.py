@@ -21,7 +21,8 @@ warnings.filterwarnings("ignore")
 ROOT = Path(__file__).resolve().parent.parent
 TEMPLATE = ROOT / "radio_ai" / "template" / "header_template.hwp"
 CONTACT_PLACEHOLDER = "{{연락처}}"
-PROGRAM_TITLE = "알아두면 쓸모있는 AI"
+PROGRAM_TITLE = "AI로 세상 읽기"  # 2026-12-24 제목 변경(9회부터). 8회까지는 원고 front matter 의 program 값
+OLD_TITLE = "알아두면 쓸모있는 AI"
 
 # 1회차 샘플(.hwp)에서 그대로 가져온 문단모양(para)·글자모양(char) id
 PARA_BODY, PARA_OPENING, PARA_QUESTION, PARA_CLOSING = "0", "21", "23", "25"
@@ -75,10 +76,13 @@ def _blank(doc, para_id=PARA_BODY, char_id=CHAR_BODY):
 def render(md_path, out_dir, contact="", hwpx_copy=False):
     meta, sections = parse(md_path)
     doc = HwpxDocument.open(TEMPLATE)
+    title = meta.get("program", PROGRAM_TITLE)
     for p in doc.paragraphs:
         for r in p.runs:
             if CONTACT_PLACEHOLDER in (r.text or ""):
                 r.text = r.text.replace(CONTACT_PLACEHOLDER, contact)
+            if OLD_TITLE in (r.text or "") and title != OLD_TITLE:
+                r.text = r.text.replace(OLD_TITLE, title)
 
     for name, num, lines in sections:
         if name == "오프닝":
@@ -123,7 +127,7 @@ def render(md_path, out_dir, contact="", hwpx_copy=False):
     stamp = air[2:].replace("-", "") if air else Path(md_path).stem
     out_dir = Path(out_dir)
     out_dir.mkdir(parents=True, exist_ok=True)
-    out_path = out_dir / f"{PROGRAM_TITLE}_{stamp}.hwp"
+    out_path = out_dir / f"{title}_{stamp}.hwp"
     doc.save_to_path(out_path)
     if hwpx_copy:
         # 예비본: .hwp 가 열리지 않을 때를 대비한 한글 표준(OWPML) 형식

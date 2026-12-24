@@ -134,7 +134,7 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("plan")
     ap.add_argument("--out", default=str(ROOT / "output"))
-    ap.add_argument("--name", default="알아두면 쓸모있는 AI_시즌2 개편 기획서")
+    ap.add_argument("--name", default="AI로 세상 읽기_시즌2 개편 기획서")
     ap.add_argument("--skip", action="append", default=[], help="넣지 않을 중제목(일부 글자)")
     args = ap.parse_args()
     print(render(args.plan, Path(args.out) / f"{args.name}.hwp", args.skip))

@@ -20,7 +20,7 @@
    진행자는 개인·가족 이야기를 하지 않고 공통의 대상(어르신들, 청취자분들)으로 말한다(상황극 역할만 예외). 제작메모에 다음 주 예고를 적는다.
 4. **HWP 생성**: `pip install -r requirements.txt` 후
    `python tools/render_script.py radio_ai/episodes/epNN.md --contact <강사 연락처> --out output`
-   → `python tools/hwp_to_text.py "output/알아두면 쓸모있는 AI_YYMMDD.hwp"` 로 내용·분량 확인.
+   → `python tools/hwp_to_text.py "output/AI로 세상 읽기_YYMMDD.hwp"` 로 내용·분량 확인.
 5. **기록**: curriculum.yaml 의 해당 회차 `status: done`. `output/` 은 커밋하지 않는다(.gitignore).
    epNN.md 와 curriculum.yaml 을 커밋·푸시한다.
 6. **전달**: 매주 **원고 한글 파일(.hwp) 1개만** 전달한다. 계획서·예비본은 요청이 있을 때만.

@@ -1,4 +1,4 @@
-# <알아두면 쓸모있는 AI> 중·후반기 개편 기획서 (9~25회차)
+# <AI로 세상 읽기> 중·후반기 개편 기획서 (9~25회차)
 
 > 2026-12-09. 사용자가 준 개편 기획서(`drafts/season2_plan_gemini.md`, 24회 기준)를 25회(4/16 종영, 12/18 휴방)에 맞춰 보완했다.
 > 회차별 세부(tool·idea)는 `curriculum.yaml`, 원고 규칙은 `.claude/skills/radio-script/SKILL.md`.

@@ -1,6 +1,6 @@
 # maumcore
 
-## 라디오 <알아두면 쓸모있는 AI> 원고 자동화
+## 라디오 <AI로 세상 읽기>(8회까지 <알아두면 쓸모있는 AI>) 원고 자동화
 
 50대 이상 신중년 대상 라디오 AI 실용교육 코너(매주 금요일, 6개월 26회)의 원고를
 1회차 샘플과 **같은 한글(.hwp) 서식**으로 매주 월요일 만들어 전달합니다.
@@ -19,7 +19,7 @@
 ```bash
 pip install -r requirements.txt
 python tools/render_script.py radio_ai/episodes/ep02.md --contact 010-0000-0000
-# → output/알아두면 쓸모있는 AI_261030.hwp
+# → output/AI로 세상 읽기_YYMMDD.hwp (8회까지는 원고의 program 값)
 python tools/render_plan.py
 # → output/알아두면 쓸모있는 AI_전체계획서.hwp
 ```
