@@ -21,7 +21,7 @@ warnings.filterwarnings("ignore")
 ROOT = Path(__file__).resolve().parent.parent
 TEMPLATE = ROOT / "radio_ai" / "template" / "header_template.hwp"
 CONTACT_PLACEHOLDER = "{{연락처}}"
-PROGRAM_TITLE = "AI로 세상 읽기"  # 2026-12-24 제목 변경(9회부터). 8회까지는 원고 front matter 의 program 값
+PROGRAM_TITLE = "알아두면 쓸모있는 AI"  # 프로그램 제목(12/31 사용자 확인: 제목 그대로). 원고 front matter 의 program 값이 있으면 그 값
 OLD_TITLE = "알아두면 쓸모있는 AI"
 
 # 1회차 샘플(.hwp)에서 그대로 가져온 문단모양(para)·글자모양(char) id
